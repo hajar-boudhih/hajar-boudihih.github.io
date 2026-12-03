@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hajar BOUDHIH — Cybersecurity Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Hajar BOUDHIH, cybersecurity engineering student at EMSI Marrakech, looking for a PFE internship.">
+<meta property="og:title" content="Hajar BOUDHIH — Cybersecurity Engineer Portfolio">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<style>
+:root{
+  --bg:oklch(0.94 0.012 75); --bg2:oklch(0.98 0.009 75); --fg:oklch(0.21 0.014 68); --muted:oklch(0.47 0.014 68); --border:oklch(0.86 0.016 72);
+  --accent:oklch(0.54 0.2 25); --accent2:oklch(0.42 0.16 8); --glow:oklch(0.54 0.2 25 / 0.14);
+  --term:oklch(0.17 0.008 285); --termfg:oklch(0.94 0.01 75); --ok:oklch(0.5 0.13 158); --warn:oklch(0.66 0.13 76); --bad:oklch(0.58 0.17 25);
+  --radius:16px; --shadow:0 10px 40px -14px oklch(0.2 0.01 68 / 0.16);
+}
+:root[data-theme="dark"]{
+  --bg:oklch(0.17 0.008 285); --bg2:oklch(0.22 0.008 285); --fg:oklch(0.93 0.01 75); --muted:oklch(0.72 0.012 75); --border:oklch(0.35 0.01 285);
+  --accent:oklch(0.73 0.18 25); --accent2:oklch(0.61 0.17 12); --glow:oklch(0.73 0.18 25 / 0.19);
+  --term:oklch(0.12 0.006 285); --termfg:oklch(0.93 0.01 75); --shadow:0 10px 40px -14px oklch(0 0 0 / 0.6);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65;transition:background .4s,color .4s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+code,pre,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+#bg{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:100}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--border)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.logo{font-weight:800;letter-spacing:-.5px;font-size:1.1rem;font-family:ui-monospace,Menlo,monospace}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:2px;align-items:center}
+.links a{padding:8px 10px;border-radius:10px;font-size:.8rem;color:var(--muted);transition:.25s;font-family:ui-monospace,Menlo,monospace}
+.links a:hover,.links a.active{color:var(--fg);background:var(--glow)}
+.ctrl{display:flex;gap:8px;align-items:center}
+.btn-i{border:1px solid var(--border);background:var(--bg2);width:40px;height:40px;border-radius:12px;cursor:pointer;font-size:.9rem;font-weight:700;transition:.25s}
+.btn-i:hover{transform:translateY(-2px);border-color:var(--accent)}
+#burger{display:none}
+@media(max-width:1080px){
+  #burger{display:block}
+  .links{position:fixed;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:12px;border-bottom:1px solid var(--border);transform:translateY(-130%);transition:.35s;align-items:stretch;max-height:80vh;overflow:auto}
+  .links.open{transform:none}
+}
+
+/* SECTIONS */
+section{padding:100px 0 30px}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;font-family:ui-monospace,Menlo,monospace}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-1px;line-height:1.15;font-family:ui-monospace,Menlo,monospace}
+h2 .tg{color:var(--accent)}
+.sub{color:var(--muted);margin:10px 0 32px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:transform .25s ease,border-color .25s,box-shadow .25s;transform-style:preserve-3d}
+.card:hover{border-color:var(--accent)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.chip{display:inline-block;padding:3px 11px;border-radius:99px;font-size:.74rem;border:1px solid var(--border);background:var(--bg);color:var(--muted);margin:3px 4px 3px 0;transition:.2s}
+.chip:hover{color:var(--fg);border-color:var(--accent);transform:translateY(-2px)}
+.muted{color:var(--muted)}
+.pill{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:99px;background:var(--glow);color:var(--accent);text-transform:uppercase;margin-left:8px;vertical-align:middle}
+.pill.ok{background:rgba(34,197,94,.15);color:var(--ok)}
+.pill.warn{background:rgba(245,158,11,.16);color:var(--warn)}
+
+/* buttons */
+.btn{padding:12px 22px;border-radius:14px;font-weight:600;font-size:.92rem;border:1px solid var(--border);background:var(--bg2);transition:.25s;display:inline-flex;gap:8px;align-items:center;cursor:pointer}
+.btn:hover{transform:translateY(-3px);border-color:var(--accent)}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;box-shadow:0 10px 30px -8px var(--glow)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{padding:7px 16px;border-radius:99px;border:1px solid var(--border);background:var(--bg2);cursor:pointer;font-size:.82rem;transition:.2s}
+.tab:hover{border-color:var(--accent)}
+.tab.on{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-color:transparent}
+.hide{display:none!important}
+
+/* HERO */
+#home{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:90px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:7px 16px;border-radius:99px;border:1px solid var(--border);background:var(--bg2);font-size:.82rem;margin-bottom:22px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%,100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
+.hero h1{font-size:clamp(2.3rem,6vw,4.2rem);letter-spacing:-2px;line-height:1.05}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.typing{font-size:clamp(1.05rem,2.4vw,1.5rem);margin:14px 0;min-height:2.2em;font-weight:600;font-family:ui-monospace,Menlo,monospace}
+.typing b{color:var(--accent)}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.social{display:flex;gap:10px;margin-top:24px}
+.social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--border);background:var(--bg2);font-weight:700;font-size:.8rem;transition:.25s}
+.social a:hover{transform:translateY(-4px) rotate(-6deg);border-color:var(--accent);color:var(--accent)}
+.term{background:var(--term);color:var(--termfg);border-radius:16px;border:1px solid var(--border);overflow:hidden;box-shadow:var(--shadow)}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;background:rgba(255,255,255,.05);font-size:.74rem;color:#8a92ad}
+.term .bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.term .bar i:nth-child(1){background:#ff5f57}.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term .bar span{margin-left:8px}
+.term pre{padding:16px 18px;font-size:.8rem;line-height:1.7;overflow:auto;white-space:pre-wrap}
+.term .ok{color:#4ade80}.term .warn{color:#fbbf24}.term .bad{color:#f87171}.term .dim{color:#7f88a5}.term .acc{color:#a5b4fc}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08)}
+.statgrid div{background:var(--term);padding:16px}
+.statgrid b{display:block;font-size:1.8rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.statgrid span{font-size:.76rem;color:#9aa2b8;line-height:1.3;display:block}
+.trusted{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px;align-items:center}
+.org{display:flex;gap:10px;align-items:center;padding:10px 16px;border:1px solid var(--border);border-radius:14px;background:var(--bg2);font-size:.82rem;transition:.25s}
+.org:hover{transform:translateY(-3px);border-color:var(--accent)}
+.org .lg{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:800;font-size:.72rem}
+.org small{display:block;color:var(--muted);font-size:.72rem}
+
+/* MARQUEE */
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);margin-top:50px}
+.track{display:flex;gap:12px;width:max-content;animation:scroll 40s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.tool{padding:10px 20px;border-radius:12px;border:1px solid var(--border);background:var(--bg2);font-weight:600;white-space:nowrap;font-size:.88rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+.about p{margin-bottom:14px}
+.portrait{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.pimg{width:92px;height:92px;border-radius:30% 70% 60% 40%/40% 40% 60% 60%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.8rem;overflow:hidden;flex:none;animation:morph 9s ease-in-out infinite}
+.pimg img{width:100%;height:100%;object-fit:cover}
+@keyframes morph{50%{border-radius:60% 40% 36% 64%/58% 60% 40% 42%}}
+.info dt{font-size:.7rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-top:14px;font-family:ui-monospace,Menlo,monospace}
+.info dd{font-size:.92rem}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--accent2));opacity:.5}
+.tl{position:relative;margin-bottom:22px}
+.tl::before{content:"";position:absolute;left:-30px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl .head{display:flex;gap:14px;align-items:flex-start}
+.tl .lg{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:800;font-size:.8rem;flex:none}
+.tl h3{font-size:1.08rem;line-height:1.3}
+.tl .meta{color:var(--accent);font-size:.83rem;font-weight:600}
+.tl ul{margin:12px 0 10px 18px;color:var(--muted);font-size:.92rem}
+.tl li{margin-bottom:4px}
+
+/* SKILLS */
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:34px}
+.tl2{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--bg2);transition:.25s}
+.tl2:hover{transform:translateY(-3px) scale(1.02);border-color:var(--accent)}
+.tl2 .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--glow);color:var(--accent);font-weight:800;font-size:.68rem;flex:none}
+.tl2 small{display:block;color:var(--muted);font-size:.68rem;line-height:1.2}
+.tl2 b{font-size:.86rem}
+.cat h3{margin-bottom:12px;font-size:1.02rem}
+.bar{height:8px;border-radius:8px;background:var(--border);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.lang-row{margin-bottom:16px}
+.lang-row .top{display:flex;justify-content:space-between;font-weight:600}
+
+/* PROJECTS */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:26px;align-items:center}
+@media(max-width:900px){.feat{grid-template-columns:1fr}}
+.feat .num{font-family:ui-monospace,Menlo,monospace;font-size:2.4rem;font-weight:800;color:var(--accent);opacity:.35;line-height:1}
+.feat .tag{font-size:.74rem;color:var(--accent);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:6px 0}
+.feat h3{font-size:1.3rem;line-height:1.3;margin-bottom:10px}
+.feat .foot{display:flex;gap:14px;align-items:center;margin-top:14px;font-size:.84rem;flex-wrap:wrap}
+.lnk{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.04em}
+.lnk:hover{text-decoration:underline}
+.proj .ico{font-size:1.6rem}
+.proj .cat{font-size:.72rem;color:var(--accent);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.proj h4{margin:4px 0 8px;font-size:1.02rem;line-height:1.35}
+.proj p{font-size:.88rem;color:var(--muted)}
+.proj .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:.78rem;color:var(--muted)}
+
+/* CTF */
+.stat{text-align:center}
+.stat b{font-size:2.4rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.comp{display:grid;grid-template-columns:260px 1fr;gap:22px;margin-bottom:20px;align-items:center}
+@media(max-width:760px){.comp{grid-template-columns:1fr}}
+.comp .shot{border-radius:12px;border:1px solid var(--border);background:var(--glow);aspect-ratio:4/3;display:grid;place-items:center;font-size:2.4rem;cursor:zoom-in;overflow:hidden;position:relative}
+.comp .shot img{width:100%;height:100%;object-fit:cover}
+.comp .shot span{position:absolute;bottom:8px;right:8px;font-size:.68rem;background:var(--bg2);padding:2px 8px;border-radius:8px;border:1px solid var(--border)}
+.comp h3{margin:4px 0 6px}
+.rank{font-weight:800;color:var(--accent)}
+.labs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.lab{padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--bg)}
+.lab b{display:block;font-size:.86rem}.lab small{color:var(--muted)}
+.lab.full{border-color:var(--ok)}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:200;display:none;place-items:center;padding:30px;cursor:zoom-out}
+#lightbox.on{display:grid}
+#lightbox img{max-width:100%;max-height:90vh;border-radius:12px}
+
+/* GITHUB */
+.gh{display:grid;grid-template-columns:1fr 1.4fr;gap:22px}
+@media(max-width:900px){.gh{grid-template-columns:1fr}}
+.ghp{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+.ghp img,.ghp .av{width:72px;height:72px;border-radius:50%;border:2px solid var(--accent);background:var(--glow);display:grid;place-items:center;font-weight:800;color:var(--accent)}
+.ghs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.ghs div{text-align:center;padding:10px;border:1px solid var(--border);border-radius:12px}
+.ghs b{display:block;font-size:1.4rem}
+.repo{display:block;padding:14px 16px;border:1px solid var(--border);border-radius:14px;background:var(--bg2);margin-bottom:10px;transition:.25s}
+.repo:hover{border-color:var(--accent);transform:translateX(4px)}
+.repo b{font-size:.92rem;color:var(--accent)}
+.repo p{font-size:.82rem;color:var(--muted)}
+.repo small{font-size:.74rem;color:var(--muted)}
+
+/* CERTS */
+.cg{margin-bottom:34px}
+.cg h3{margin-bottom:14px;font-size:1.1rem}
+.cert{display:flex;gap:14px;align-items:flex-start}
+.cert .ic{font-size:1.6rem}
+.cert h4{font-size:.96rem;line-height:1.35}
+.cert small{color:var(--muted);display:block;font-size:.78rem}
+.cert .v{color:var(--accent);font-weight:700;font-size:.78rem}
+.cert.prep{border-style:dashed}
+
+/* CONTACT */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--border);font-size:.92rem}
+.crow button{border:1px solid var(--border);background:var(--bg);border-radius:8px;padding:3px 10px;font-size:.74rem;cursor:pointer;transition:.2s}
+.crow button:hover{border-color:var(--accent);color:var(--accent)}
+form label{display:block;font-size:.74rem;font-family:ui-monospace,Menlo,monospace;color:var(--accent);margin:12px 0 4px;letter-spacing:.08em;text-transform:uppercase}
+form input,form select,form textarea{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);outline:none;transition:.2s}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+form textarea{min-height:120px;resize:vertical}
+.note{font-size:.76rem;color:var(--muted);margin-top:10px}
+.big{font-family:ui-monospace,Menlo,monospace;font-size:clamp(1.6rem,4vw,2.4rem);text-align:center;margin:60px 0 10px;font-weight:800}
+.big span{color:var(--accent)}
+
+/* ================= GRID / PORTFOLIO THEME ================= */
+#bg{display:none}
+/* The supplied reference's quiet grid and floating code navigation, adapted to Hajar's content. */
+#sky{position:fixed;inset:0;z-index:0;width:100%;height:100%;pointer-events:none;opacity:.68}
+.astro{display:none!important}
+.wrap{position:relative;z-index:1}
+#footer{position:relative;z-index:1}
+html[data-theme="dark"] body,html[data-theme="light"] body{
+  background-color:var(--bg);
+  background-image:linear-gradient(to right,color-mix(in oklch,var(--border) 36%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in oklch,var(--border) 36%,transparent) 1px,transparent 1px);
+  background-size:56px 56px;
+  background-attachment:fixed;
+}
+body,button,input,select,textarea{font-family:Sora,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3,.big{font-family:Sora,"Segoe UI",system-ui,sans-serif;font-weight:700;letter-spacing:0}
+h2{font-size:2.4rem;letter-spacing:0}
+h2 .tg{color:var(--accent);font-size:.5em;vertical-align:.4em;margin-right:12px}
+.hero h1{font-size:4.7rem;letter-spacing:0;font-style:normal;line-height:1.04}
+.name-first{color:var(--fg)}
+.grad{color:var(--accent);background:none;-webkit-text-fill-color:currentColor;animation:none}
+.eyebrow{font-family:"Space Mono",monospace;letter-spacing:0;font-size:.76rem;color:var(--accent)}
+.logo{font-family:"Space Mono",monospace;font-size:1.05rem;font-style:normal}
+.logo span{color:var(--accent)}
+.links a{font-family:"Space Mono",monospace;font-size:.8rem;letter-spacing:0}
+.typing{font-family:"Space Mono",monospace;font-style:normal;font-weight:600;font-size:1.25rem}
+.typing b{color:var(--accent)}
+.card,.org,.repo,.badge{backdrop-filter:blur(10px)}
+html[data-theme="dark"] .card,html[data-theme="dark"] .org,html[data-theme="dark"] .repo,html[data-theme="dark"] .badge{background:color-mix(in oklch,var(--bg2) 84%,transparent)}
+.term{background:var(--term);border-color:var(--border);backdrop-filter:none;min-height:280px;box-shadow:var(--shadow)}
+.term .bar i{display:inline-block}
+.term .bar::before{content:none}
+.dot{background:var(--ok)}
+.pill.warn{background:var(--glow);color:var(--accent)}
+.big{font-style:normal;font-size:3rem}
+.big span{color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--fg);border:1px solid var(--accent);box-shadow:none}
+#home{position:relative}
+.hero,.trusted,.marquee{position:relative;z-index:1}
+.astro{position:absolute;right:-10%;top:4%;width:min(760px,75vw);aspect-ratio:1;opacity:.32;pointer-events:none;animation:spin 260s linear infinite;z-index:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+#home{overflow-x:clip}
+html[data-theme="light"] .grad,html[data-theme="light"] .logo span,html[data-theme="light"] .typing b,html[data-theme="light"] .big span{color:var(--accent)}
+html[data-theme="light"] h2 .tg{color:var(--accent)}
+@media(max-width:700px){.astro{right:-30%;opacity:.2}}
+.pwrap{width:150px;flex:none}
+
+/* education cards with illustrated banner */
+.edugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(244px,1fr));gap:20px;align-items:stretch}
+.ecard{padding:0;overflow:hidden;position:relative;border-radius:24px}
+.ecard.on{border-color:var(--accent);box-shadow:0 0 44px -8px var(--glow)}
+.ban{position:relative;height:190px;overflow:hidden;background:linear-gradient(180deg,var(--h1),var(--h2))}
+.ban::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px}
+.ban svg{position:absolute;inset:0;width:100%;height:100%}
+.ban .wm{position:absolute;left:14px;top:4px;font-size:5.4rem;font-weight:800;opacity:.17;letter-spacing:-3px;font-family:Inter,sans-serif;line-height:1.1}
+.ban .moon{position:absolute;right:38px;top:34px;width:44px;height:44px;border-radius:50%;background:#ffd479;box-shadow:0 0 0 14px rgba(255,212,121,.25),0 0 0 28px rgba(255,212,121,.12),0 0 50px rgba(255,212,121,.5)}
+.ebadge{position:absolute;right:14px;top:14px;padding:5px 14px;border-radius:99px;font-size:.78rem;font-weight:700;font-family:ui-monospace,Menlo,monospace;background:rgba(5,8,30,.75);border:1px solid rgba(255,255,255,.25);color:#fff}
+.ebadge.go{color:#7dffb0;border-color:rgba(125,255,176,.5);background:rgba(20,80,50,.55)}
+.elogo{position:absolute;left:22px;top:158px;width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--h1),var(--h2));border:4px solid var(--bg2);box-shadow:var(--shadow);z-index:2}
+.ebody{padding:44px 22px 24px}
+.ebody .date{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-size:.78rem;color:#ffcf6b;background:rgba(255,200,80,.13);padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.ebody h3{font-size:1.45rem;line-height:1.2;margin-bottom:6px}
+.ebody p{font-size:.9rem;margin-bottom:12px}
+
+/* big square tool tiles + tooltip */
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:16px;margin:10px 0 40px}
+.tile{position:relative;aspect-ratio:1;border:2px solid rgba(255,200,87,.32);border-radius:22px;background:rgba(16,22,56,.55);backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:.25s;cursor:default}
+html[data-theme="light"] .tile{background:rgba(255,255,255,.7)}
+.tile:hover{border-color:#ffc457;box-shadow:0 0 34px -4px rgba(255,196,87,.55);transform:translateY(-5px)}
+.tile .glyph{width:54px;height:54px;display:grid;place-items:center}
+.tile .glyph img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 8px rgba(255,255,255,.15))}
+.tile .bdg{width:54px;height:54px;border:3px solid currentColor;border-radius:16px;display:grid;place-items:center;font-weight:800;font-size:1.05rem;font-family:ui-monospace,Menlo,monospace}
+.tile small{font-size:.8rem;color:var(--muted);text-align:center;padding:0 6px;line-height:1.2}
+.tile::after{content:attr(data-role);position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(4px);padding:5px 13px;border:1px solid #ffc457;border-radius:10px;background:#120f2c;color:#ffc457;font-size:.72rem;font-family:ui-monospace,Menlo,monospace;white-space:nowrap;opacity:0;pointer-events:none;transition:.2s;z-index:5}
+.tile:hover::after{opacity:1;transform:translateX(-50%)}
+
+/* LOGOS */
+.logo-img{width:100%;height:100%;object-fit:contain;padding:6px;border-radius:inherit}
+.lg.img,.ic.img{background:var(--bg);border:1px solid var(--border)}
+.lg.img img{width:100%;height:100%;object-fit:contain;padding:5px}
+.tl2 .ic img{width:22px;height:22px;object-fit:contain}
+.tl2 .ic{background:var(--bg);border:1px solid var(--border)}
+.tool img{width:18px;height:18px;vertical-align:-4px;margin-right:8px}
+.fchip{position:absolute;padding:5px 11px;border-radius:12px;background:var(--bg2);border:1px solid var(--border);box-shadow:var(--shadow);font-size:.72rem;font-weight:700;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.pwrap{position:relative;padding:14px 0 26px}
+.pwrap .pimg{width:130px;height:130px;font-size:2.4rem}
+/* years rail */
+.rail{display:flex;justify-content:space-between;margin:0 0 26px;padding:0 4px;position:relative;font-family:ui-monospace,Menlo,monospace;font-size:.78rem;color:var(--muted)}
+.rail::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));opacity:.4}
+.rail span{position:relative;background:var(--bg);padding:2px 10px;border:1px solid var(--border);border-radius:99px}
+.rail span:last-child{color:var(--accent);border-color:var(--accent)}
+/* attack-chain flow */
+.flow{padding:16px 18px;font-size:.78rem}
+.flow .st{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+.flow .st b{font-weight:600}.flow .st em{margin-left:auto;font-style:normal;font-size:.68rem;padding:2px 8px;border-radius:99px;background:rgba(255,138,76,.18);color:#ffb68a}
+.flow .st i{width:9px;height:9px;border-radius:50%;flex:none}
+.flow .ar{text-align:center;color:#8d7b70;line-height:1.2;font-size:.9rem}
+.cthumb{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid var(--border);margin-bottom:12px;cursor:zoom-in;transition:.3s}
+.cthumb:hover{transform:scale(1.02)}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+footer{padding:46px 0;text-align:center;color:var(--muted);font-size:.86rem;border-top:1px solid var(--border);margin-top:70px}
+
+/* ===== Reference-inspired details ===== */
+:root{--gold:var(--accent)}
+/* floating pill navbar */
+nav{top:18px;left:50%;right:auto;transform:translateX(-50%);width:min(1160px,calc(100% - 32px));border:1px solid var(--border);border-radius:99px;background:color-mix(in oklch,var(--bg2) 88%,transparent);box-shadow:var(--shadow)}
+nav .wrap{height:64px;padding:0 18px;max-width:none}
+.links a.active{background:var(--glow);color:var(--gold);border-radius:99px}
+.links a{border-radius:99px}
+@media(max-width:1080px){.links{top:92px;border-radius:14px;left:12px;right:12px;border:1px solid var(--border)}}
+/* filter pills: gold when active */
+.tab{font-family:ui-monospace,Menlo,monospace;font-size:.78rem;background:rgba(255,255,255,.03)}
+.tab.on{background:var(--accent);color:var(--fg);border-color:transparent;font-weight:700;box-shadow:none}
+/* tool tiles */
+.tools{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:18px}
+.tile{border:1px solid var(--border);background:var(--bg2);border-radius:14px;gap:8px;padding:14px 6px 12px;justify-content:space-between;box-shadow:none}
+html[data-theme="light"] .tile{background:var(--bg2);border-color:var(--border)}
+.tile .glyph{width:58px;height:58px;margin-top:auto;filter:none}
+.tile small{margin-bottom:auto;color:var(--muted);font-size:.76rem;font-weight:500}
+html[data-theme="light"] .tile small{color:var(--muted)}
+.tile:hover{border-color:var(--accent);box-shadow:0 6px 18px -12px var(--accent);transform:translateY(-4px)}
+.tile::after{border-radius:8px;background:var(--term);color:var(--termfg);border-color:var(--accent);box-shadow:var(--shadow)}
+/* education cards */
+.ecard{background:var(--bg2);border-radius:16px}
+html[data-theme="light"] .ecard{background:var(--bg2)}
+.ecard.on{border-color:var(--ok);box-shadow:0 0 28px -14px var(--ok)}
+.ebadge{display:inline-flex;gap:6px;align-items:center}
+.ebadge.go{color:var(--ok);background:var(--bg2);border-color:var(--ok)}
+.ban{height:200px}
+.elogo{top:166px;width:66px;height:66px;border-radius:16px;border:5px solid var(--bg2);font-size:1.05rem}
+html[data-theme="light"] .elogo{border-color:var(--bg2)}
+.ebody{padding:48px 24px 26px}
+.ebody .date{border:1px solid var(--border);font-size:.76rem;color:var(--accent);background:var(--glow)}
+.ebody h3{font-size:1.35rem}
+.ebody .chip{font-family:"Space Mono",monospace;font-size:.72rem;background:var(--bg);border-color:var(--border);color:var(--muted);padding:5px 12px;margin:4px 6px 4px 0}
+html[data-theme="light"] .ebody .chip{color:var(--muted);background:var(--bg);border-color:var(--border)}
+.ban .wm{font-size:4rem;top:10px}
+.ban .moon{display:none}
+/* stats bar */
+.sbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;padding:26px 34px;border:1px solid var(--border);border-radius:16px;background:color-mix(in oklch,var(--accent) 5%,var(--bg2));box-shadow:none;margin-bottom:30px}
+.sbar b{display:block;font-size:2.6rem;font-weight:800;color:var(--gold);line-height:1.1;font-family:ui-monospace,Menlo,monospace}
+.sbar span{color:var(--muted);font-size:.92rem}
+/* proof gallery cards */
+.proofs{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px}
+.comp{display:block;padding:0;overflow:hidden;border-radius:16px;margin:0;background:var(--bg2);border-color:var(--border)}
+html[data-theme="light"] .comp{background:var(--bg2)}
+.comp .shot{border-radius:0;border:0;border-bottom:1px solid var(--border);aspect-ratio:16/8;background:linear-gradient(135deg,var(--term),color-mix(in oklch,var(--term) 76%,var(--accent)));font-size:3.6rem}
+.comp .shot::before{content:attr(data-wm);position:absolute;left:18px;bottom:-14px;font-size:5.6rem;font-weight:800;letter-spacing:-4px;color:rgba(255,255,255,.1);font-family:Inter,sans-serif}
+.comp .shot::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
+.comp .shot i{font-style:normal;position:relative;z-index:1;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5))}
+.comp .cbody{padding:22px 24px 24px}
+.comp .cbody .chip{font-family:ui-monospace,Menlo,monospace}
+.competition-empty{display:grid;grid-template-columns:58px minmax(0,1fr) auto;align-items:center;gap:22px;min-height:164px;padding:24px 28px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:color-mix(in oklch,var(--bg2) 62%,transparent)}
+.competition-mark{width:54px;height:54px;display:grid;place-items:center;border:1px solid var(--border);background:var(--glow);color:var(--accent);font-size:1.5rem}
+.competition-empty h3{font-size:1.05rem;line-height:1.4;margin-bottom:5px}
+.competition-empty p{color:var(--muted);font-size:.88rem}
+.competition-types{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:7px}
+.competition-types span,.competition-entry-top span{padding:5px 9px;border:1px solid var(--border);color:var(--muted);font: .68rem "Space Mono",monospace}
+.competition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}
+.competition-entry h3{font-size:1.08rem;margin:14px 0 7px}
+.competition-entry p{color:var(--muted);font-size:.88rem}
+.competition-entry strong{display:block;color:var(--accent);margin-top:12px}
+.competition-entry>div:last-child{margin-top:10px}
+.competition-entry-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+@media(max-width:700px){.competition-empty{grid-template-columns:48px minmax(0,1fr);gap:14px;padding:20px 16px}.competition-mark{width:46px;height:46px}.competition-types{grid-column:1/-1;justify-content:flex-start}}
+/* cert cards */
+.cert{border-color:var(--border);border-radius:14px;background:var(--bg2)}
+html[data-theme="light"] .cert{background:var(--bg2)}
+.cert:hover{border-color:var(--accent);box-shadow:0 6px 18px -12px var(--accent)}
+.cert .ic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:var(--glow);border:1px solid var(--border);flex:none}
+/* custom cursor */
+.cur,.cur-dot{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@page{size:A4;margin:13mm 12mm 15mm}
+@media print{
+  html,body{min-height:0;overflow:visible;scroll-behavior:auto;background:var(--bg)!important;color:var(--fg)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:9pt;line-height:1.45}
+  #bg,#sky,#progress,.astro,.cur,.cur-dot,.marquee,.tabs,#burger,form{display:none!important}
+  nav{position:static;top:auto;left:auto;right:auto;transform:none;width:100%;margin:0 0 7mm;box-shadow:none;border-radius:12px;background:var(--bg2)}
+  nav .wrap{height:14mm;max-width:none;padding:0 4mm}
+  .links,.ctrl{display:none!important}
+  .wrap,#app{width:100%;max-width:none;padding-left:0;padding-right:0}
+  section{padding:5mm 0;min-height:0!important;break-inside:auto}
+  #home{display:block;min-height:0;padding:0;overflow:visible;break-after:page}
+  .hero{grid-template-columns:1.1fr .9fr;gap:6mm}
+  .hero h1{font-size:30pt}
+  h2{font-size:18pt}
+  .typing{font-size:11pt}
+  .term{min-height:0;box-shadow:none}
+  .statgrid div{padding:3mm}
+  .statgrid b,.sbar b{font-size:18pt}
+  .card,.org,.repo,.cert,.ecard,.comp,.proj,.tl,.tile{box-shadow:none!important;break-inside:avoid;page-break-inside:avoid;transform:none!important;transition:none!important}
+  .rv{opacity:1!important;transform:none!important}
+  .about{grid-template-columns:1fr 1fr;gap:5mm}
+  .g2,.g3{grid-template-columns:repeat(2,minmax(0,1fr));gap:4mm}
+  .feat{grid-template-columns:1fr 1fr;gap:5mm}
+  .tools{grid-template-columns:repeat(5,minmax(0,1fr));gap:3mm;margin-bottom:5mm}
+  .tile{aspect-ratio:auto;min-height:22mm;padding:3mm}
+  .tile .glyph{width:12mm;height:12mm}
+  .tile small{font-size:7pt}
+  .sbar{grid-template-columns:repeat(4,minmax(0,1fr));gap:3mm;padding:4mm;margin-bottom:5mm}
+  .proofs{grid-template-columns:repeat(2,minmax(0,1fr));gap:4mm}
+  .contact{grid-template-columns:1fr}
+  .portfolio-download,footer{display:none!important}
+  .big{font-size:20pt;margin:5mm 0 0}
+  .card,.org,.repo,.comp,.cert{background:var(--bg2)!important}
+  .btn{padding:5px 9px;font-size:8pt}
+  footer{padding:4mm 0;margin-top:8mm}
+}
+@media(max-width:700px){
+  .hero h1{font-size:3rem}
+  h2{font-size:1.8rem}
+  .big{font-size:2rem}
+}
+
+/* ===== calm, readable theme ===== */
+:root{--bg:oklch(.975 .008 85);--bg2:oklch(.995 .004 85);--fg:oklch(.27 .02 250);--muted:oklch(.5 .02 250);--border:oklch(.9 .01 85);--accent:oklch(.5 .09 195);--accent2:oklch(.42 .08 215);--glow:oklch(.5 .09 195/.1);--term:var(--bg2);--termfg:var(--fg);--shadow:0 8px 30px -16px oklch(.3 .03 250/.18)}
+:root[data-theme="dark"]{--bg:oklch(.2 .015 255);--bg2:oklch(.245 .016 255);--fg:oklch(.94 .006 85);--muted:oklch(.74 .012 255);--border:oklch(.34 .015 255);--accent:oklch(.78 .09 190);--accent2:oklch(.7 .09 210);--glow:oklch(.78 .09 190/.14);--term:var(--bg2);--termfg:var(--fg);--shadow:0 8px 30px -16px #000}
+body{background-image:none!important;line-height:1.75}
+#sky,#bg{display:none!important}
+body,button,input,select,textarea,.links a,.typing,.mono,.eyebrow{font-family:Inter,system-ui,sans-serif}
+h1,h2,h3,.big,.logo{font-family:Newsreader,Georgia,serif;font-weight:600}
+.eyebrow,h2 .tg{display:none}
+.logo{font-size:1.2rem}
+.links a{font-size:.78rem;padding:8px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.2rem)}
+.btn.primary{color:#fff}
+:root[data-theme="dark"] .btn.primary{color:oklch(.2 .02 250)}
+.interests{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.interest i{font-style:normal;font-size:1.8rem;display:block;margin-bottom:10px}
+.interest h3{font-size:1.25rem;margin-bottom:6px}
+.interest p{color:var(--muted);font-size:.92rem}
+.cert.has-img{flex-direction:column;gap:12px;padding:14px}
+.cmeta{display:flex;gap:14px;align-items:flex-start}
+.cthumb{display:block;width:100%;padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in}
+.cthumb img{display:block;width:100%;height:auto}
+.cthumb:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas><canvas id="sky"></canvas>
+<div id="progress"></div>
+<nav>
+  <div class="wrap">
+    <a href="#home" class="logo" id="logo"></a>
+    <div class="links" id="links"></div>
+    <div class="ctrl">
+      <button class="btn-i" id="lang" aria-label="Language">EN</button>
+      <button class="btn-i" id="theme" aria-label="Theme">🌙</button>
+      <button class="btn-i" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap" id="app"></main>
+<footer id="footer"></footer>
+<div id="lightbox"><img alt=""></div>
+
+<script>
+/* ==================================================================
+   ✏️  EDIT ONLY THIS BLOCK. Every text has "fr" and "en".
+   Content below is taken from Hajar BOUDHIH's CV.
+   ================================================================== */
+const D = {
+  name: "Hajar BOUDHIH",
+  handle: "hajar-boudhih",
+  initials: "HB",
+  email: "hajarbousec@gmail.com",
+  phone: "+212 7 00 78 75 17",
+  location: { fr: "Marrakech, Maroc", en: "Marrakech, Morocco" },
+  github: "https://github.com/hajar-boudhih",
+  linkedin: "https://www.linkedin.com/in/hajar-boudhih-a01a0a279",
+  cv: "cv.pdf",                             // put your CV PDF next to index.html with this name
+  photo: "",                                // e.g. "hajar.jpeg" (copy the photo next to index.html)
+
+  pfe: { fr: "Disponible pour un stage PFE en cybersécurité", en: "Available for a PFE internship in cybersecurity" },
+  roles: {
+    fr: ["Élève ingénieure en Cybersécurité", "SOC · Détection · Réponse aux incidents", "Sécurité offensive & défensive", "DevSecOps & Blockchain"],
+    en: ["Cybersecurity Engineering Student", "SOC · Detection · Incident Response", "Offensive & Defensive Security", "DevSecOps & Blockchain"]
+  },
+  intro: {
+    fr: "Élève ingénieure en **Cybersécurité** à l'EMSI Marrakech. Je simule des attaques, je conçois des architectures sécurisées et je construis des chaînes de détection et de réponse aux incidents.",
+    en: "Cybersecurity **engineering student** at EMSI Marrakech. I simulate attacks, design secure architectures and build detection and incident-response pipelines."
+  },
+  orgs: [
+    { short: "VC", name: "verse-concept", sub: { fr: "Stage · 2025", en: "Internship · 2025" } },
+    { short: "EMSI", name: "EMSI Marrakech", sub: { fr: "Cycle ingénieur Cybersécurité", en: "Cybersecurity engineering cycle" } },
+    { short: "FST", name: "FST Guéliz", sub: { fr: "Licence · DEUST", en: "Bachelor's · DEUST" } }
+  ],
+  terminalTitle: "Mission log",
+  heroStats: [
+    { n: 8, label: { fr: "Projets réalisés", en: "Projects built" } },
+    { n: 5, label: { fr: "Certificats", en: "Certificates" } },
+    { n: 1, label: { fr: "Stage en entreprise", en: "Company internship" } },
+    { n: 2, label: { fr: "Rôles associatifs", en: "Community roles" } }
+  ],
+  marquee: [
+    { n: "Burp Suite", s: "burpsuite" }, { n: "Docker", s: "docker" }, { n: "Python", s: "python" }, { n: "React", s: "react" },
+    { n: "Laravel", s: "laravel" }, { n: "Solidity", s: "solidity" }, { n: "Git", s: "git" }, { n: "GitHub", s: "github", c: "ffffff" },
+    { n: "Cisco", s: "cisco" }, { n: "VMware", s: "vmware", c: "a9b6d6" }, { n: "IPFS", s: "ipfs" }, { n: "Suricata" }, { n: "Zabbix" }, { n: "MISP" }
+  ],
+  floatChips: ["SOC", "CTI", "DevSecOps"],
+
+  /* ---------- ABOUT ---------- */
+  aboutSub: { fr: "Qui suis-je, et ce que je sais faire", en: "Who I am and what I can do" },
+  about: {
+    fr: [
+      "Je suis **Hajar Boudhih**, élève ingénieure en **2ème année de Cybersécurité à l'EMSI Marrakech**, titulaire d'une Licence en Sciences et Techniques en Cybersécurité (FST Guéliz).",
+      "Je suis passionnée par la **sécurité offensive** (tests d'intrusion, simulation d'attaques) comme **défensive** (SOC, détection, gestion des incidents, threat intelligence) et par la conception d'architectures sécurisées.",
+      "J'ai construit un SOC décentralisé sur blockchain, réglé un IDS Suricata pour réduire les faux positifs, et développé un outil d'audit d'applications Android. Je cherche un PFE à forte valeur ajoutée en cybersécurité."
+    ],
+    en: [
+      "I'm **Hajar Boudhih**, **2nd-year Cybersecurity engineering student at EMSI Marrakech**, with a Bachelor's in Science and Technology in Cybersecurity (FST Guéliz).",
+      "I'm passionate about **offensive security** (penetration testing, attack simulation) as well as **defensive security** (SOC, detection, incident management, threat intelligence) and secure architecture design.",
+      "I built a blockchain-based decentralized SOC, tuned a Suricata IDS to cut false positives, and developed an Android app audit tool. I'm looking for a high-impact cybersecurity PFE."
+    ]
+  },
+  info: [
+    { k: { fr: "FORMATION", en: "EDUCATION" }, v: { fr: "Cycle ingénieur Cybersécurité, EMSI Marrakech", en: "Cybersecurity engineering cycle, EMSI Marrakech" } },
+    { k: { fr: "SPÉCIALITÉ", en: "SPECIALTY" }, v: { fr: "SOC, tests d'intrusion, réseaux, DevSecOps, blockchain", en: "SOC, penetration testing, networks, DevSecOps, blockchain" } },
+    { k: { fr: "EXPÉRIENCE", en: "EXPERIENCE" }, v: { fr: "Stage — e-commerce sécurisé DevSecOps & blockchain, verse-concept", en: "Internship — secure e-commerce DevSecOps & blockchain, verse-concept" } },
+    { k: { fr: "DISPONIBILITÉ", en: "AVAILABILITY" }, v: { fr: "Stage PFE en cybersécurité, dates à convenir", en: "PFE internship in cybersecurity, dates to be agreed" } },
+    { k: { fr: "LOCALISATION", en: "LOCATION" }, v: { fr: "Marrakech, Maroc", en: "Marrakech, Morocco" } },
+    { k: { fr: "LANGUES", en: "LANGUAGES" }, v: { fr: "Arabe · Français · Anglais professionnel", en: "Arabic · French · Professional English" } }
+  ],
+
+  /* ---------- EXPERIENCE ---------- */
+  expSub: { fr: "Expérience en entreprise", en: "Company experience" },
+  experience: [
+    { logo: "VC", role: { fr: "Stagiaire — Plateforme e-commerce sécurisée", en: "Intern — Secure e-commerce platform" }, recent: true,
+      org: { fr: "verse-concept — Marrakech, Maroc", en: "verse-concept — Marrakech, Morocco" },
+      date: { fr: "2025", en: "2025" },
+      points: { fr: ["Développement d'une plateforme e-commerce sécurisée avec des techniques **DevSecOps**",
+                     "Intégration de la **blockchain** pour les transactions, afin de stocker des preuves immuables"],
+                en: ["Developed a secure e-commerce platform using **DevSecOps** techniques",
+                     "Integrated **blockchain** for transactions to store immutable evidence"] },
+      stack: ["DevSecOps", "Blockchain", "Docker", "Git", "SAST / DAST"] }
+  ],
+
+  /* ---------- EDUCATION ---------- */
+  eduSub: { fr: "Mon parcours académique", en: "My academic path" },
+  years: ["2021", "2022", "2025", "2026"],
+  education: [
+    { logo: "EMSI", status: "ongoing", date: { fr: "2026 — En cours", en: "2026 — Present" },
+      title: { fr: "Cycle Ingénieur en Cybersécurité — 2ème année", en: "Engineering Cycle in Cybersecurity — 2nd year" },
+      org: "EMSI — École Marocaine des Sciences de l'Ingénierie · Marrakech",
+      tags: [{ fr: "Sécurité des SI", en: "Information security" }, { fr: "Cryptographie", en: "Cryptography" }, { fr: "Réseaux avancés", en: "Advanced networks" }, { fr: "Tests d'intrusion", en: "Penetration testing" }, { fr: "Forensique", en: "Forensics" }] },
+    { logo: "FST", status: "done", date: { fr: "2025", en: "2025" },
+      title: { fr: "Licence en Sciences et Techniques — Cybersécurité", en: "Bachelor's in Science & Technology — Cybersecurity" },
+      org: "Faculté des Sciences et Techniques Guéliz · Marrakech",
+      tags: [{ fr: "Cybersécurité", en: "Cybersecurity" }, { fr: "Réseaux", en: "Networks" }, { fr: "Développement", en: "Development" }] },
+    { logo: "FST", status: "done", date: { fr: "2022 — 2024", en: "2022 — 2024" },
+      title: { fr: "DEUST — Mathématiques, Informatique, Physique et Chimie", en: "DEUST — Mathematics, Computer Science, Physics & Chemistry" },
+      org: "Faculté des Sciences et Techniques Guéliz · Marrakech",
+      tags: [{ fr: "Mathématiques", en: "Mathematics" }, { fr: "Informatique", en: "Computer science" }, { fr: "Physique", en: "Physics" }, { fr: "Chimie", en: "Chemistry" }] },
+    { logo: "LMA", status: "done", date: { fr: "2021", en: "2021" },
+      title: { fr: "Baccalauréat — Physique-Chimie (BIOF), mention Très Bien", en: "Baccalauréat — Physics-Chemistry (BIOF), Very Good honors" },
+      org: "Lycée Maghrib Al Arabi · Marrakech",
+      tags: [{ fr: "Physique-Chimie", en: "Physics-Chemistry" }, "BIOF", { fr: "Mention Très Bien", en: "Very Good honors" }] }
+  ],
+
+  /* ---------- SKILLS ---------- */
+  skillsSub: { fr: "Les outils que j'utilise — survole un logo", en: "The tools I use — hover a logo" },
+  skillCards: [
+    { ic: "⚔️", name: { fr: "Sécurité offensive & défensive", en: "Offensive & defensive security" },
+      items: [{ fr: "Tests d'intrusion web", en: "Web penetration testing" }, "OWASP ZAP", "Burp Suite", "Nmap", "Suricata", "Snort", "SSLyze", "WhatWeb", "MITRE ATT&CK", "MITRE Caldera"] },
+    { ic: "🛡️", name: { fr: "SOC & Gestion des incidents", en: "SOC & Incident management" },
+      items: ["TheHive 5", "Cortex", { fr: "Analyse IoC", en: "IoC analysis" }, { fr: "Automatisation des réponses", en: "Response automation" }, "MISP", "theHarvester"] },
+    { ic: "🌐", name: { fr: "Réseaux & Infrastructure", en: "Networks & Infrastructure" },
+      items: ["Cisco Packet Tracer", "GNS3", "TCP/IP", "BGP", "OSPF", "VLAN", "VPN", { fr: "Équipements réseau", en: "Network devices" }] },
+    { ic: "💻", name: { fr: "Développement", en: "Development" },
+      items: ["C", { fr: "Java (POO)", en: "Java (OOP)" }, "Python", "HTML/CSS", "JavaScript", "React", "Laravel", "Bootstrap", "Solidity"] },
+    { ic: "☁️", name: { fr: "DevSecOps & Cloud", en: "DevSecOps & Cloud" },
+      items: ["Docker", { fr: "Déploiement cloud", en: "Cloud deployment" }, "Git", "GitHub", "SAST", "DAST"] },
+    { ic: "🧠", name: { fr: "Soft skills", en: "Soft skills" },
+      items: { fr: ["Prise d'initiative", "Travail en équipe", "Esprit d'analyse", "Gestion du stress", "Communication technique", "Anglais professionnel"],
+               en: ["Initiative", "Teamwork", "Analytical mind", "Stress management", "Technical communication", "Professional English"] } }
+  ],
+  languages: [
+    { name: { fr: "Arabe", en: "Arabic" }, level: { fr: "Maternelle", en: "Native" }, pct: 100 },
+    { name: { fr: "Français", en: "French" }, level: { fr: "Courant", en: "Fluent" }, pct: 90 },
+    { name: { fr: "Anglais", en: "English" }, level: { fr: "Professionnel", en: "Professional" }, pct: 75 }
+  ],
+
+  /* ---------- PROJECTS ---------- */
+  projSub: { fr: "Ce que j'ai construit, de A à Z", en: "What I've built, end to end" },
+  featured: [
+    { ic: "⛓️", tag: { fr: "FEATURED · 2026 · SOC & Blockchain", en: "FEATURED · 2026 · SOC & Blockchain" },
+      title: { fr: "ChainSOC — SOC décentralisé sur blockchain", en: "ChainSOC — Blockchain-based decentralized SOC" },
+      desc: { fr: "Preuve de concept d'un Centre d'Opérations de Sécurité décentralisé : détection automatique d'événements suspects sur une machine cible, stockage des preuves dans **IPFS**, enregistrement immuable sur blockchain **Ganache** (smart contract Solidity), dashboard React temps réel avec alertes email.",
+              en: "Proof of concept of a decentralized Security Operations Center: automatic detection of suspicious events on a target machine, evidence stored in **IPFS**, immutable record on a **Ganache** blockchain (Solidity smart contract), real-time React dashboard with email alerts." },
+      stack: ["Bash", "Python3", "React", "IPFS", "Solidity", "Ganache", "Web3.py", "SSH", "Cron", "Gmail SMTP"],
+      status: { fr: "RÉALISÉ", en: "DONE" }, where: "2026 · PoC",
+      link: { label: "GITHUB", url: "" },
+      termTitle: "chainsoc — pipeline",
+      flow: [
+        { label: { fr: "Détection · Bash / Cron sur la cible", en: "Detection · Bash / Cron on the target" }, tag: { fr: "événement", en: "event" }, color: "#ef4444" },
+        { label: { fr: "Preuves · stockage IPFS", en: "Evidence · IPFS storage" }, tag: "IPFS", color: "#f59e0b" },
+        { label: { fr: "Blockchain · smart contract Solidity (Ganache)", en: "Blockchain · Solidity smart contract (Ganache)" }, tag: { fr: "immuable", en: "immutable" }, color: "#38bdf8" },
+        { label: { fr: "Dashboard React · alerte email Gmail SMTP", en: "React dashboard · Gmail SMTP email alert" }, tag: { fr: "alerte", en: "alert" }, color: "#22c55e" }
+      ],
+      lines: [] },
+    { ic: "🚨", tag: { fr: "FEATURED · 2026 · Détection", en: "FEATURED · 2026 · Detection" },
+      title: { fr: "IDS Tuning — Suricata", en: "IDS Tuning — Suricata" },
+      desc: { fr: "Mise en place et tuning d'un IDS **Suricata** dans un environnement virtualisé (Windows attaquant / Ubuntu cible). Règles personnalisées pour détecter les scans Nmap et les pings, et seuil (20 paquets SYN en 10 s) qui fait passer les alertes de **500 à 1 par scan**, réduisant les faux positifs.",
+              en: "Setup and tuning of a **Suricata** IDS in a virtualized environment (Windows attacker / Ubuntu target). Custom rules to detect Nmap scans and pings, plus a threshold (20 SYN packets in 10 s) that cuts alerts from **500 to 1 per scan**, reducing false positives." },
+      stack: ["Suricata", "Nmap", { fr: "Règles personnalisées", en: "Custom rules" }, "Threshold", { fr: "Virtualisation", en: "Virtualization" }],
+      status: { fr: "RÉALISÉ", en: "DONE" }, where: "2026",
+      link: { label: "GITHUB", url: "" },
+      termTitle: "suricata — tuning",
+      lines: { fr: ["<dim>$ nmap -sS ubuntu-target</dim>", "<bad>[!]</bad> avant tuning   500 alertes", "<dim>──── threshold: 20 SYN / 10 s ────</dim>", "<ok>[+]</ok> après tuning   1 alerte par scan", "<acc>→ faux positifs réduits</acc>"],
+              en: ["<dim>$ nmap -sS ubuntu-target</dim>", "<bad>[!]</bad> before tuning   500 alerts", "<dim>──── threshold: 20 SYN / 10 s ────</dim>", "<ok>[+]</ok> after tuning   1 alert per scan", "<acc>→ false positives reduced</acc>"] } },
+    { ic: "📱", tag: { fr: "FEATURED · 2026 · Sécurité mobile", en: "FEATURED · 2026 · Mobile security" },
+      title: { fr: "Evidence Collector — audit d'APK Android", en: "Evidence Collector — Android APK audit" },
+      desc: { fr: "Outil Python (Tkinter) qui automatise l'audit d'applications Android selon **OWASP MASVS/MASTG** : composants exposés, permissions, secrets (clés API, tokens), génération d'un SBOM, score de risque (0–100) et rapport HTML professionnel. Intégrable en CI/CD via un générateur de tests de non-régression.",
+              en: "Python (Tkinter) tool that automates Android app audits following **OWASP MASVS/MASTG**: exposed components, permissions, secrets (API keys, tokens), SBOM generation, risk score (0–100) and a professional HTML report. Can be plugged into CI/CD through a regression-test generator." },
+      stack: ["Python", "Tkinter", "OWASP MASVS", "OWASP MASTG", "SBOM", "CI/CD"],
+      status: { fr: "RÉALISÉ", en: "DONE" }, where: "2026",
+      link: { label: "GITHUB", url: "" },
+      termTitle: "evidence_collector.py",
+      lines: { fr: ["<dim>$ python evidence_collector.py app.apk</dim>", "<ok>[+]</ok> composants exposés", "<ok>[+]</ok> permissions analysées", "<warn>[!]</warn> secrets détectés (clés API, tokens)", "<ok>[+]</ok> SBOM généré", "<dim>──────── score de risque ────────</dim>", "<acc>0 ────────────────────── 100</acc>", "<ok>✔</ok> rapport HTML produit"],
+              en: ["<dim>$ python evidence_collector.py app.apk</dim>", "<ok>[+]</ok> exposed components", "<ok>[+]</ok> permissions analysed", "<warn>[!]</warn> secrets found (API keys, tokens)", "<ok>[+]</ok> SBOM generated", "<dim>──────── risk score ────────</dim>", "<acc>0 ────────────────────── 100</acc>", "<ok>✔</ok> HTML report produced"] } }
+  ],
+  otherSub: { fr: "Autres projets", en: "Other projects" },
+  projCats: [ { id: "a", fr: "SOC & Détection", en: "SOC & Detection" }, { id: "b", fr: "Blockchain & DevSecOps", en: "Blockchain & DevSecOps" }, { id: "c", fr: "Réseau", en: "Network" } ],
+  others: [
+    { ic: "📊", cat: "a", title: { fr: "Sys003 — détection d'attaques", en: "Sys003 — attack detection" },
+      desc: { fr: "Système de détection d'attaques basé sur des règles, avec supervision continue via un tableau de bord pour des applications 3 tiers.", en: "Rule-based attack detection system with continuous monitoring through a dashboard for 3-tier applications." },
+      stack: [{ fr: "Règles de détection", en: "Detection rules" }, "Dashboard", { fr: "Apps 3 tiers", en: "3-tier apps" }], meta: { fr: "2026", en: "2026" }, url: "" },
+    { ic: "🕵️", cat: "a", title: { fr: "MISP — ingestion d'IOC", en: "MISP — IOC ingestion" },
+      desc: { fr: "Outil d'ingestion automatisée d'indicateurs de menace (IOC) avec scoring de confiance, réduisant le temps de traitement manuel de 60 %.", en: "Automated threat-indicator (IOC) ingestion tool with confidence scoring, cutting manual processing time by 60%." },
+      stack: ["MISP", "IOC", "Scoring"], meta: { fr: "2026", en: "2026" }, url: "" },
+    { ic: "🛒", cat: "b", title: { fr: "E-commerce DevSecOps & blockchain", en: "DevSecOps & blockchain e-commerce" },
+      desc: { fr: "Plateforme e-commerce sécurisée par des pratiques DevSecOps, avec blockchain pour stocker des preuves immuables des transactions.", en: "E-commerce platform secured with DevSecOps practices, using blockchain to store immutable evidence of transactions." },
+      stack: ["DevSecOps", "Blockchain", "SAST / DAST"], meta: { fr: "2025", en: "2025" }, url: "" },
+    { ic: "📡", cat: "c", title: { fr: "Supervision prédictive — Zabbix", en: "Predictive monitoring — Zabbix" },
+      desc: { fr: "Infrastructure de supervision réseau prédictive avec Zabbix : routage Cisco, virtualisation VMware et détection proactive de pannes via des triggers personnalisés.", en: "Predictive network monitoring with Zabbix: Cisco routing, VMware virtualization and proactive failure detection through custom triggers." },
+      stack: ["Zabbix", "Cisco", "VMware"], meta: { fr: "2026", en: "2026" }, url: "" },
+    { ic: "🏫", cat: "c", title: { fr: "Réseau de campus — GNS3", en: "Campus network — GNS3" },
+      desc: { fr: "Conception et déploiement d'un réseau de campus complet sous GNS3 : configuration des équipements et simulation des protocoles OSPF, VLANs et STP.", en: "Design and deployment of a full campus network in GNS3: device configuration and simulation of OSPF, VLANs and STP." },
+      stack: ["GNS3", "OSPF", "VLAN", "STP"], meta: { fr: "2025", en: "2025" }, url: "" }
+  ],
+
+  /* ---------- CTF & COMPETITIONS ---------- */
+  ctfSub: { fr: "CTF, compétitions et résultats", en: "CTFs, competitions and results" },
+  ctfEmpty: { fr: "Aucun CTF ou résultat de compétition ajouté pour le moment.", en: "No CTF or competition results listed yet." },
+  ctfEmptyNote: { fr: "Cet espace est réservé aux défis, événements et classements.", en: "This space is reserved for challenges, events and placements." },
+  competitions: [],
+
+  /* ---------- INTERESTS ---------- */
+  interestsSub: { fr: "Ce qui m'intéresse en dehors du travail", en: "What I enjoy outside of work" },
+  interests: [
+    { ic: "⚛️", t: { fr: "Physique quantique", en: "Quantum physics" }, d: { fr: "Lectures et vidéos pour comprendre comment la matière se comporte à très petite échelle.", en: "Reading and watching to understand how matter behaves at the smallest scales." } },
+    { ic: "🚗", t: { fr: "Automobile et bus CAN", en: "Automotive & CAN bus" }, d: { fr: "Projets autour de l'électronique embarquée et des réseaux CAN des véhicules.", en: "Projects around vehicle electronics and CAN networks." } },
+    { ic: "📚", t: { fr: "Philosophie", en: "Philosophy" }, d: { fr: "Réfléchir aux grandes questions et à la façon de bien raisonner.", en: "Thinking about big questions and how to reason well." } },
+    { ic: "🏛️", t: { fr: "Stoïcisme", en: "Stoicism" }, d: { fr: "Une manière de rester calme et concentrée sur ce que je peux contrôler.", en: "A way to stay calm and focused on what I can control." } },
+    { ic: "🗳️", t: { fr: "Politique", en: "Politics" }, d: { fr: "Suivre l'actualité et les idées qui façonnent nos sociétés.", en: "Following current affairs and the ideas that shape societies." } }
+  ],
+
+  /* ---------- COMMUNITY ---------- */
+  communitySub: { fr: "Engagement associatif à la FST Guéliz", en: "Community involvement at FST Guéliz" },
+  community: [
+    { ic: "🛡️", img: "", kind: { fr: "Vie associative · 2024 — 2025", en: "Community · 2024 — 2025" }, rank: "",
+      title: { fr: "Vice-présidente de la cellule de sécurité", en: "Vice-president, Security Cell" },
+      org: { fr: "Faculté des Sciences et Techniques Guéliz", en: "Faculty of Science and Technology Guéliz" },
+      desc: { fr: "Co-pilotage de la cellule de sécurité de la faculté, dédiée à la sensibilisation et à la pratique de la cybersécurité.", en: "Co-led the faculty's security cell, focused on cybersecurity awareness and practice." },
+      tags: ["Leadership", { fr: "Cybersécurité", en: "Cybersecurity" }, { fr: "Travail en équipe", en: "Teamwork" }] },
+    { ic: "📣", img: "", kind: { fr: "Vie associative · 2023 — 2025", en: "Community · 2023 — 2025" }, rank: "",
+      title: { fr: "Membre du Bureau de Communication", en: "Member, Communication Office" },
+      org: { fr: "Faculté des Sciences et Techniques Guéliz", en: "Faculty of Science and Technology Guéliz" },
+      desc: { fr: "Communication des activités et événements de la faculté.", en: "Communication of the faculty's activities and events." },
+      tags: [{ fr: "Communication", en: "Communication" }, { fr: "Événementiel", en: "Events" }] }
+  ],
+
+  /* ---------- GITHUB ---------- */
+  ghSub: { fr: "Mon code, mes labs et mes projets", en: "My code, labs and projects" },
+  ghBio: { fr: "Projets de cybersécurité : SOC, détection, DevSecOps, blockchain et audit mobile.", en: "Cybersecurity projects: SOC, detection, DevSecOps, blockchain and mobile auditing." },
+
+  /* ---------- CERTIFICATIONS ---------- */
+  certSub: { fr: "Mes formations certifiantes", en: "My certified training" },
+  certGroups: [
+    { name: { fr: "🔐 Sécurité", en: "🔐 Security" }, items: [
+      { ic: "📱", t: "Mobile Security", by: "MLIAEdu", d: "", url: "" },
+      { ic: "⚠️", t: "Risk Management for Cyber Security Managers", by: "Packt", d: { fr: "18 nov. 2026", en: "Nov 18, 2026" }, url: "https://coursera.org/verify/6ETRTFJBTQWC", img: "certs/packt-risk.jpg" } ] },
+    { name: { fr: "☁️ Cloud, IA & Blockchain", en: "☁️ Cloud, AI & Blockchain" }, items: [
+      { ic: "☁️", t: "Introduction to Cloud Computing", by: "IBM", d: { fr: "2 nov. 2025", en: "Nov 2, 2025" }, url: "https://coursera.org/verify/NFPE0HG43RZ2", img: "certs/ibm-cloud.jpg" },
+      { ic: "🤖", t: "Introduction to Machine Learning", by: "Duke University", d: { fr: "26 nov. 2025", en: "Nov 26, 2025" }, url: "https://coursera.org/verify/TV6O916R32I8", img: "certs/duke-ml.jpg" },
+      { ic: "⛓️", t: "Fundamentals of Blockchain Architecture", by: "LearnQuest", d: { fr: "7 avr. 2026", en: "Apr 7, 2026" }, url: "https://coursera.org/verify/AC9OHCOFXGLX", img: "certs/learnquest-blockchain.jpg" },
+      { ic: "🗄️", t: "Introduction to NoSQL Databases", by: "IBM", d: { fr: "2 nov. 2025", en: "Nov 2, 2025" }, url: "https://coursera.org/verify/YU0U8CC53G5R", img: "certs/ibm-nosql.jpg" } ] },
+    { name: { fr: "📈 Gestion de projet", en: "📈 Project management" }, items: [
+      { ic: "📋", t: "Agile Project Management", by: "Google", d: { fr: "13 avr. 2026", en: "Apr 13, 2026" }, url: "https://coursera.org/verify/1HSTQMABSW92", img: "certs/google-agile.jpg" } ] },
+    { name: { fr: "🛡️ Exercices de crise", en: "🛡️ Crisis exercises" }, items: [
+      { ic: "🛡️", t: { fr: "KASBAH — serious game de gestion de crise cyber", en: "KASBAH — cyber crisis management serious game" }, by: "EMSI × CyberSup", d: { fr: "23–25 sept. 2026", en: "Sep 23–25, 2026" }, url: "", img: "certs/kasbah-emsi-cybersup.jpg" } ] }
+  ],
+  certPrep: null,
+
+  /* ---------- CONTACT ---------- */
+  contactSub: { fr: "Un stage PFE, une question, un projet ? Écrivez-moi.", en: "A PFE internship, a question, a project? Write to me." },
+  contactLead: { fr: "Je recherche un stage PFE en cybersécurité : SOC & détection, tests d'intrusion, DevSecOps ou sécurité blockchain.", en: "I'm looking for a PFE internship in cybersecurity: SOC & detection, penetration testing, DevSecOps or blockchain security." }
+};
+
+/* ---------- TOOL TILES ----------
+   s = simpleicons.org slug (real logo) · c = logo colour hex (optional)
+   b = badge text + shape (hex | shield | round | circle) + colour for tools without a logo */
+D.toolCats = [
+  { id: "a", fr: "SOC & Défense", en: "SOC & Defense" },
+  { id: "b", fr: "Offensif & Audit", en: "Offensive & Audit" },
+  { id: "c", fr: "Réseau & Infra", en: "Network & Infra" },
+  { id: "d", fr: "Dev & DevSecOps", en: "Dev & DevSecOps" }
+];
+D.tools = [
+  { n: "TheHive", b: "TH", shape: "hex", c: "#f5b301", role: { fr: "Gestion d'incidents", en: "Incident management" }, cat: "a" },
+  { n: "Cortex", b: "CX", shape: "round", c: "#2d9cdb", role: { fr: "Analyse automatisée", en: "Automated analysis" }, cat: "a" },
+  { n: "MISP", b: "MISP", shape: "circle", c: "#3cb371", role: { fr: "Threat intelligence", en: "Threat intelligence" }, cat: "a" },
+  { n: "Suricata", b: "SU", shape: "hex", c: "#ff8a1f", role: { fr: "IDS / IPS", en: "IDS / IPS" }, cat: "a" },
+  { n: "Snort", b: "SN", shape: "round", c: "#ef6c4d", role: { fr: "IDS / IPS", en: "IDS / IPS" }, cat: "a" },
+  { n: "MITRE ATT&CK", b: "ATT&CK", shape: "round", c: "#ef4d3d", role: { fr: "Framework TTP", en: "TTP framework" }, cat: "a" },
+  { n: "MITRE Caldera", b: "CAL", shape: "hex", c: "#8b5cf6", role: { fr: "Émulation d'adversaire", en: "Adversary emulation" }, cat: "a" },
+  { n: "Zabbix", b: "Z", shape: "round", c: "#e5231b", role: { fr: "Supervision", en: "Monitoring" }, cat: "a" },
+  { n: "Burp Suite", s: "burpsuite", role: { fr: "Pentest web", en: "Web pentest" }, cat: "b" },
+  { n: "OWASP ZAP", b: "ZAP", shape: "round", c: "#4a90e2", role: { fr: "Scan web", en: "Web scanning" }, cat: "b" },
+  { n: "Nmap", b: "NM", shape: "circle", c: "#4caf50", role: { fr: "Scan réseau", en: "Network scan" }, cat: "b" },
+  { n: "SSLyze", b: "SSL", shape: "shield", c: "#12a8b0", role: { fr: "Audit SSL/TLS", en: "SSL/TLS audit" }, cat: "b" },
+  { n: "WhatWeb", b: "WW", shape: "hex", c: "#ffb347", role: { fr: "Fingerprinting web", en: "Web fingerprinting" }, cat: "b" },
+  { n: "theHarvester", b: "tH", shape: "circle", c: "#e53935", role: { fr: "OSINT", en: "OSINT" }, cat: "b" },
+  { n: "OWASP", s: "owasp", c: "9fb4ff", role: { fr: "MASVS · MASTG", en: "MASVS · MASTG" }, cat: "b" },
+  { n: "Android", s: "android", role: { fr: "Audit d'APK", en: "APK auditing" }, cat: "b" },
+  { n: "Cisco", s: "cisco", role: { fr: "Packet Tracer · routage", en: "Packet Tracer · routing" }, cat: "c" },
+  { n: "GNS3", b: "GNS3", shape: "round", c: "#3cb371", role: { fr: "Émulation réseau", en: "Network emulation" }, cat: "c" },
+  { n: "VMware", s: "vmware", c: "a9b6d6", role: { fr: "Virtualisation", en: "Virtualization" }, cat: "c" },
+  { n: "Bash", s: "gnubash", role: { fr: "Scripting · Cron", en: "Scripting · Cron" }, cat: "c" },
+  { n: "Python", s: "python", role: { fr: "Outils sécurité", en: "Security tooling" }, cat: "d" },
+  { n: "C", s: "c", role: { fr: "Programmation", en: "Programming" }, cat: "d" },
+  { n: "Java", s: "openjdk", role: { fr: "POO", en: "OOP" }, cat: "d" },
+  { n: "JavaScript", s: "javascript", role: { fr: "Front-end", en: "Front-end" }, cat: "d" },
+  { n: "React", s: "react", role: { fr: "Dashboards", en: "Dashboards" }, cat: "d" },
+  { n: "Laravel", s: "laravel", role: { fr: "Framework PHP", en: "PHP framework" }, cat: "d" },
+  { n: "Bootstrap", s: "bootstrap", role: { fr: "UI", en: "UI" }, cat: "d" },
+  { n: "Solidity", s: "solidity", c: "9fb4ff", role: { fr: "Smart contracts", en: "Smart contracts" }, cat: "d" },
+  { n: "IPFS", s: "ipfs", role: { fr: "Stockage décentralisé", en: "Decentralized storage" }, cat: "d" },
+  { n: "Docker", s: "docker", role: { fr: "Conteneurs", en: "Containers" }, cat: "d" },
+  { n: "Git", s: "git", role: { fr: "Versioning", en: "Versioning" }, cat: "d" },
+  { n: "GitHub", s: "github", c: "ffffff", role: { fr: "Code · CI/CD", en: "Code · CI/CD" }, cat: "d" }
+];
+
+/* ---------- UI strings ---------- */
+const UI = {
+  fr: { nav: { home: "Accueil", about: "À propos", experience: "XP", education: "Formation", skills: "Compétences", projects: "Projets", ctf: "CTF", community: "Asso", interests: "Passions", certs: "Certifs", github: "GitHub", contact: "Contact" },
+        h: { about: "À propos", experience: "Expérience", education: "Formation", skills: "Compétences", projects: "Projets", ctf: "CTF & compétitions", community: "Vie associative", interests: "Centres d'intérêt", github: "GitHub", certs: "Certifications", contact: "Contact" },
+        all: "Tous", talk: "Parlons-en !", cv: "Télécharger CV", portfolioPdf: "Télécharger le portfolio PDF", myCv: "Mon CV (PDF)", mail: "M'envoyer un email", recent: "RÉCENT", ongoing: "En cours", done: "✓ Diplômé",
+        soft: "Soft skills", langs: "Langues", others: "Autres projets", repos: "Dépôts", followers: "Followers", stars: "Stars", seeGh: "Voir mon GitHub", topRepos: "Meilleurs dépôts",
+        enlarge: "⤢ agrandir", verify: "Voir le certificat", working: "Travaillons ensemble", copy: "copier", copied: "copié ✓", dl: "Télécharger mon CV",
+        fName: "nom", fEmail: "email", fSubj: "objet", fMsg: "message", send: "Envoyer le message", fNote: "Le bouton ouvre votre application email avec le message déjà rempli.",
+        subjects: ["Proposition de stage PFE", "Opportunité d'emploi", "Collaboration / projet", "Autre"], foot: "Fait avec ♥ à", viewAll: "Voir tous mes dépôts sur GitHub" },
+  en: { nav: { home: "Home", about: "About", experience: "XP", education: "Education", skills: "Skills", projects: "Projects", ctf: "CTFs", community: "Community", interests: "Interests", certs: "Certs", github: "GitHub", contact: "Contact" },
+        h: { about: "About me", experience: "Experience", education: "Education", skills: "Skills", projects: "Projects", ctf: "CTFs & competitions", community: "Community", interests: "Interests", github: "GitHub", certs: "Certifications", contact: "Contact" },
+        all: "All", talk: "Let's Talk!", cv: "Download CV", portfolioPdf: "Download portfolio PDF", myCv: "My CV (PDF)", mail: "Email me", recent: "RECENT", ongoing: "In progress", done: "✓ Graduated",
+        soft: "Soft skills", langs: "Languages", others: "Other projects", repos: "Repos", followers: "Followers", stars: "Stars", seeGh: "View my GitHub", topRepos: "Top repositories",
+        enlarge: "⤢ enlarge", verify: "View certificate", working: "Let's work together", copy: "copy", copied: "copied ✓", dl: "Download my CV",
+        fName: "name", fEmail: "email", fSubj: "subject", fMsg: "message", send: "Send message", fNote: "The button opens your email app with the message pre-filled.",
+        subjects: ["PFE internship offer", "Job opportunity", "Collaboration / project", "Other"], foot: "Built with ♥ in", viewAll: "See all my repositories on GitHub" }
+};
+/* ================================================================== */
+
+const $ = s => document.querySelector(s);
+let lang = "fr";
+try { lang = localStorage.getItem("lang") || ((navigator.language || "fr").slice(0, 2) === "en" ? "en" : "fr"); } catch (e) {}
+const T = v => (v && typeof v === "object" && !Array.isArray(v) && ("fr" in v)) ? v[lang] : v;
+const md = s => String(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const ids = ["about", "experience", "education", "skills", "projects", "ctf", "community", "interests", "certs", "github", "contact"];
+const secs = ["home", ...ids];
+
+function head(id, sub) {
+  const u = UI[lang];
+  return `<div class="eyebrow rv">0${ids.indexOf(id) + 1}</div><h2 class="rv"><span class="tg">✦</span>${u.h[id]}</h2><p class="sub rv">${T(sub) || ""}</p>`;
+}
+function termLine(s) {
+  return s.replace(/<(ok|warn|bad|dim|acc)>(.*?)<\/\1>/g, '<span class="$1">$2</span>');
+}
+
+/* ---------- sticker builders ---------- */
+const SHAPES = {
+  circle: '<circle cx="30" cy="30" r="25"/>',
+  round: '<rect x="6" y="6" width="48" height="48" rx="13"/>',
+  hex: '<polygon points="30,3 54,16.5 54,43.5 30,57 6,43.5 6,16.5"/>',
+  shield: '<path d="M30 3 L53 11 V30 C53 44 43 53 30 58 C17 53 7 44 7 30 V11 Z"/>'
+};
+function badgeSVG(t) {
+  const txt = t.b || t.n.slice(0, 2).toUpperCase(), fs = txt.length > 4 ? 11 : txt.length > 3 ? 13 : txt.length > 2 ? 15 : 19;
+  return `<svg viewBox="0 0 60 60" width="56" height="56" fill="none" stroke="${t.c || "var(--accent)"}" stroke-width="3.4" stroke-linejoin="round">${SHAPES[t.shape || "round"]}<text x="30" y="${30 + fs * .36}" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-weight="800" font-size="${fs}" fill="${t.c || "var(--accent)"}" stroke="none">${txt}</text></svg>`;
+}
+const FB = { burpsuite: "#ff6633", owasp: "#e8eaf6", android: "#3ddc84", cisco: "#1ba0d7", vmware: "#a9b6d6", gnubash: "#4eaa25", python: "#4b8bbe", c: "#659ad2", openjdk: "#f89820", javascript: "#f7df1e", react: "#61dafb", laravel: "#ff2d20", bootstrap: "#9b6cf0", solidity: "#9fb4ff", ipfs: "#65c2cb", docker: "#2496ed", git: "#f05032", github: "#ffffff" };
+function toolTiles() {
+  return D.tools.map(t => `<div class="tile" data-cat="${t.cat}" data-role="${T(t.role)}"><div class="glyph">${t.s
+    ? `<img src="https://cdn.simpleicons.org/${t.s}${t.c ? "/" + t.c : ""}" alt="${t.n}" loading="lazy" data-fb="${t.n.slice(0, 2).toUpperCase()}" data-slug="${t.s}">`
+    : badgeSVG(t)}</div><small>${t.n}</small></div>`).join("");
+}
+function scene(kind) {
+  const ground = `<rect x="0" y="168" width="400" height="22" fill="rgba(0,0,12,.72)"/><circle cx="24" cy="172" r="14" fill="rgba(0,0,12,.6)"/><circle cx="380" cy="172" r="14" fill="rgba(0,0,12,.6)"/>`;
+  if (kind === "classic") {
+    let arches = ""; for (let i = 0; i < 8; i++) { const x = 72 + i * 32; arches += `<path d="M${x} 168 V134 a9 9 0 0 1 18 0 V168Z" fill="rgba(255,255,255,.15)"/>`; }
+    return `<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMax slice"><rect x="52" y="96" width="296" height="74" fill="rgba(0,0,12,.52)"/><polygon points="92,96 200,50 308,96" fill="rgba(0,0,12,.58)"/><circle cx="200" cy="84" r="8" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"/>${arches}${ground}</svg>`;
+  }
+  let win = ""; for (let r = 0; r < 6; r++) for (let c = 0; c < 5; c++) win += `<rect x="${178 + c * 18}" y="${54 + r * 18}" width="9" height="9" fill="rgba(255,255,255,.22)"/>`;
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 7; c++) win += `<rect x="${48 + c * 17}" y="${94 + r * 18}" width="8" height="8" fill="rgba(255,255,255,.16)"/>`;
+  return `<svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMax slice"><rect x="40" y="86" width="130" height="86" fill="rgba(0,0,12,.55)"/><rect x="170" y="42" width="100" height="130" fill="rgba(0,0,12,.62)"/><rect x="168" y="38" width="104" height="8" fill="#ffd479"/><rect x="270" y="98" width="90" height="74" fill="rgba(0,0,12,.5)"/>${win}${ground}</svg>`;
+}
+function renderEdu(u) {
+  const hues = [["#16a34a", "#0b3d24"], ["#2563eb", "#0a2766"], ["#0ea5b7", "#0a3a55"], ["#7c3aed", "#2a1766"]];
+  const rail = `<div class="rail rv">${D.years.map(y => `<span>${T(y)}</span>`).join("")}</div>`;
+  return `<section id="education">${head("education", D.eduSub)}${rail}<div class="edugrid">${D.education.map((e, i) => {
+    const h = hues[i % 4], on = e.status !== "done";
+    return `<div class="card ecard rv tilt ${on ? "on" : ""}" style="--h1:${h[0]};--h2:${h[1]}">
+      <div class="ban">${scene(e.scene || (i === 0 ? "modern" : "classic"))}<div class="wm">${e.logo}</div><div class="moon"></div><span class="ebadge ${on ? "go" : ""}">${on ? "● " + u.ongoing : u.done}</span></div>
+      <div class="elogo">${e.logo}</div>
+      <div class="ebody"><span class="date">${T(e.date)}</span><h3>${T(e.title)}</h3><p class="muted">${e.org}</p><div>${e.tags.map(s => `<span class="chip">${T(s)}</span>`).join("")}</div></div></div>`;
+  }).join("")}</div></section>`;
+}
+function astro() {
+  const Z = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"]; let g = "", t = "";
+  Z.forEach((z, i) => { g += `<text transform="rotate(${i * 30}) translate(0,-262)" text-anchor="middle" font-size="${i === 8 ? 34 : 24}" fill="${i === 8 ? "#ffd479" : "currentColor"}">${z}\uFE0E</text>`; });
+  for (let i = 0; i < 72; i++) t += `<line x1="0" y1="-290" x2="0" y2="${i % 6 ? -282 : -276}" transform="rotate(${i * 5})"/>`;
+  return `<div class="astro" style="color:var(--accent)"><svg viewBox="-300 -300 600 600" fill="none" stroke="currentColor" stroke-width="1"><circle r="292"/><circle r="236"/><circle r="150" stroke-dasharray="3 7"/>${t}<g stroke="none" fill="currentColor" font-family="Georgia,serif">${g}</g></svg></div>`;
+}
+
+function render() {
+  const u = UI[lang];
+  document.documentElement.lang = lang;
+  $("#lang").textContent = lang === "fr" ? "EN" : "FR";
+  $("#logo").textContent = D.name;
+  $("#links").innerHTML = secs.map(i => `<a href="#${i}">${u.nav[i]}</a>`).join("");
+
+  /* HOME */
+  const home = `
+  <section id="home">
+    <div class="hero">
+      <div>
+        <div class="badge rv"><span class="dot"></span>${T(D.pfe)}</div>
+        <h1 class="rv"><span class="name-first">${D.name.split(" ")[0]}</span><br><span class="grad">${D.name.split(" ").slice(1).join(" ")}</span></h1>
+        <div class="typing rv"><b>✦</b> <span id="typed"></span><span class="cursor"></span></div>
+        <p class="muted rv" style="max-width:540px">${md(T(D.intro))}</p>
+        <div class="cta rv"><a class="btn primary" href="#contact">${u.talk}</a>${D.cv ? `<a class="btn" href="${D.cv}" download>⬇ ${u.cv}</a>` : ""}<a class="btn portfolio-download" href="/hajar-boudhih-portfolio.pdf" download>↓ ${u.portfolioPdf}</a></div>
+        <div class="social rv"><a href="${D.github}" target="_blank" rel="noopener" title="GitHub">GH</a><a href="${D.linkedin}" target="_blank" rel="noopener" title="LinkedIn">in</a><a href="mailto:${D.email}" title="Email">@</a></div>
+      </div>
+      <div class="term rv tilt">
+        <div class="bar"><i></i><i></i><i></i><span>${D.terminalTitle}</span></div>
+        <div class="statgrid">${D.heroStats.map(s => `<div><b data-count="${s.n}" data-prefix="${s.prefix || ""}">0</b><span>${T(s.label)}</span></div>`).join("")}</div>
+      </div>
+    </div>
+    <div class="trusted rv">${D.orgs.map(o => `<div class="org"><div class="lg">${o.short}</div><div><b>${o.name}</b><small>${T(o.sub)}</small></div></div>`).join("")}</div>
+    <div class="marquee rv"><div class="track">${[...D.marquee, ...D.marquee].map(t => `<div class="tool">${t.s ? `<img src="https://cdn.simpleicons.org/${t.s}${t.c ? "/" + t.c : ""}" alt="" loading="lazy" onerror="this.remove()">` : ""}${t.n}</div>`).join("")}</div></div>
+  </section>`;
+
+  /* ABOUT */
+  const about = `<section id="about">${head("about", D.aboutSub)}
+    <div class="about">
+      <div class="card rv tilt">${D.about[lang].map(p => `<p>${md(p)}</p>`).join("")}
+        <div class="cta">${D.cv ? `<a class="btn primary" href="${D.cv}" download>${u.myCv}</a>` : ""}<a class="btn" href="mailto:${D.email}">${u.mail}</a></div></div>
+      <div class="card rv tilt">
+        <div class="portrait"><div class="pwrap"><div class="pimg">${D.photo ? `<img src="${D.photo}" alt="${D.name}">` : D.initials}</div>${D.floatChips.map((c, i) => `<span class="fchip" style="top:${["0%", "6%", "78%"][i % 3]};left:${["-6%", "70%", "58%"][i % 3]};animation-delay:${i * .8}s">${c}</span>`).join("")}</div><div class="muted">✦ ${D.name.toUpperCase()} — ${T(D.location)}</div></div>
+        <dl class="info">${D.info.map(i => `<dt>${T(i.k)}</dt><dd>${T(i.v)}</dd>`).join("")}</dl>
+      </div>
+    </div></section>`;
+
+  /* EXPERIENCE */
+  const exp = `<section id="experience">${head("experience", D.expSub)}<div class="timeline">${D.experience.map(e => `
+    <div class="tl rv"><div class="card tilt"><div class="head"><div class="lg">${e.logo}</div><div>
+      <h3>${T(e.role)}${e.recent ? `<span class="pill">${u.recent}</span>` : ""}</h3><div class="muted" style="font-size:.88rem">${T(e.org)}</div><div class="meta">${T(e.date)}</div></div></div>
+      <ul>${e.points[lang].map(p => `<li>${md(p)}</li>`).join("")}</ul>${e.stack.map(s => `<span class="chip">${T(s)}</span>`).join("")}</div></div>`).join("")}</div></section>`;
+
+  /* EDUCATION */
+  const edu = `<section id="education">${head("education", D.eduSub)}<div class="timeline">${D.education.map(e => `
+    <div class="tl rv"><div class="card tilt"><div class="head"><div class="lg">${e.logo}</div><div>
+      <h3>${T(e.title)}<span class="pill ${e.status === "done" ? "ok" : "warn"}">${e.status === "done" ? u.done : u.ongoing}</span></h3>
+      <div class="muted" style="font-size:.88rem">${e.org}</div><div class="meta">${T(e.date)}</div></div></div>
+      <div style="margin-top:12px">${e.tags.map(s => `<span class="chip">${T(s)}</span>`).join("")}</div></div></div>`).join("")}</div></section>`;
+
+  /* SKILLS */
+  const skills = `<section id="skills">${head("skills", D.skillsSub)}
+    <div class="tabs rv" data-group="tools"><button class="tab on" data-f="all">${u.all}</button>${D.toolCats.map(c => `<button class="tab" data-f="${c.id}">${T(c)}</button>`).join("")}</div>
+    <div class="tools rv" id="tools">${D.tools.map(t => `<div class="tl2" data-cat="${t.cat}"><div class="ic">${t.n.slice(0, 2).toUpperCase()}</div><div><small>${T(t.role)}</small><b>${t.n}</b></div></div>`).join("")}</div>
+    <div class="grid g3">${D.skillCards.map(c => `<div class="card cat rv tilt"><h3>${c.ic} ${T(c.name)}</h3>${(Array.isArray(c.items) ? c.items : c.items[lang]).map(i => `<span class="chip">${T(i)}</span>`).join("")}</div>`).join("")}
+      <div class="card cat rv"><h3>🗣️ ${u.langs}</h3>${D.languages.map(l => `<div class="lang-row"><div class="top"><span>${T(l.name)}</span><span class="muted" style="font-weight:400;font-size:.85rem">${T(l.level)}</span></div><div class="bar"><i data-w="${l.pct}"></i></div></div>`).join("")}</div></div></section>`;
+
+  /* PROJECTS */
+  const feat = D.featured.map((p, i) => `
+    <div class="card feat rv"><div><div class="num">0${i + 1}</div><div class="tag">${p.ic} ${T(p.tag)}</div><h3>${T(p.title)}</h3><p class="muted">${md(T(p.desc))}</p>
+      <div style="margin-top:10px">${p.stack.map(s => `<span class="chip">${T(s)}</span>`).join("")}</div>
+      <div class="foot"><span class="pill ok" style="margin:0">${T(p.status)}</span><span class="muted">${p.where}</span>${p.link.url ? `<a class="lnk" href="${p.link.url}" target="_blank" rel="noopener">${p.link.label} ↗</a>` : ""}</div></div>
+      <div class="term"><div class="bar"><i></i><i></i><i></i><span>${p.termTitle}</span></div>${p.flow && !p.lines.length ? `<div class="flow">${p.flow.map((f, k) => `${k ? '<div class="ar">↓</div>' : ""}<div class="st"><i style="background:${f.color}"></i><b>${T(f.label)}</b><em>${T(f.tag)}</em></div>`).join("")}</div>` : `<pre>${(Array.isArray(p.lines) ? p.lines : p.lines[lang]).map(termLine).join("\n")}</pre>`}</div></div>`).join("");
+  const proj = `<section id="projects">${head("projects", D.projSub)}${feat}
+    <h3 class="rv" style="margin:36px 0 16px;font-family:ui-monospace,Menlo,monospace">${T(D.otherSub)}</h3>
+    <div class="tabs rv" data-group="proj"><button class="tab on" data-f="all">${u.all}</button>${D.projCats.map(c => `<button class="tab" data-f="${c.id}">${T(c)}</button>`).join("")}</div>
+    <div class="grid g3" id="others">${D.others.map(p => `<div class="card proj rv tilt" data-cat="${p.cat}"><div class="ico">${p.ic}</div><div class="cat">${T(D.projCats.find(c => c.id === p.cat))}</div><h4>${T(p.title)}</h4><p>${T(p.desc)}</p>
+      <div style="margin-top:10px">${p.stack.map(s => `<span class="chip">${T(s)}</span>`).join("")}</div><div class="foot"><span>${T(p.meta)}</span>${p.url ? `<a class="lnk" href="${p.url}" target="_blank" rel="noopener">CODE ↗</a>` : ""}</div></div>`).join("")}</div>
+    <p class="rv" style="margin-top:22px"><a class="lnk" href="${D.github}?tab=repositories" target="_blank" rel="noopener">${u.viewAll} →</a></p></section>`;
+
+  /* CTF */
+  const ctfCards = D.competitions.map(c => `<article class="card competition-entry rv"><div class="competition-entry-top"><span>${T(c.kind)}</span><span>${T(c.date)}</span></div><h3>${T(c.title)}</h3><p>${T(c.description)}</p>${c.result ? `<strong>${T(c.result)}</strong>` : ""}${c.tags ? `<div>${c.tags.map(t => `<span class="chip">${T(t)}</span>`).join("")}</div>` : ""}</article>`).join("");
+  const ctf = `<section id="ctf">${head("ctf", D.ctfSub)}
+    ${ctfCards ? `<div class="competition-grid">${ctfCards}</div>` : `<div class="competition-empty rv"><div class="competition-mark" aria-hidden="true">✦</div><div><h3>${T(D.ctfEmpty)}</h3><p>${T(D.ctfEmptyNote)}</p></div><div class="competition-types"><span>CTF</span><span>Competitions</span><span>Rankings</span></div></div>`}</section>`;
+
+  /* COMMUNITY */
+  const community = `<section id="community">${head("community", D.communitySub)}
+    <div class="proofs">${D.community.map(c => `<div class="card comp rv tilt"><div class="shot" data-wm="${(T(c.org).match(/[A-Z]/g) || []).slice(0, 3).join("")}" ${c.img ? `data-img="${c.img}"` : ""}>${c.img ? `<img src="${c.img}" alt="${T(c.title)}"><span>${u.enlarge}</span>` : `<i>${c.ic}</i>`}</div><div class="cbody">
+      <div class="muted" style="font-size:.8rem">${T(c.kind)} ${c.rank ? `· <span class="rank">${c.rank}</span>` : ""}</div><h3>${T(c.title)}</h3><div class="muted" style="font-size:.86rem">${T(c.org)}</div><p style="margin-top:8px">${T(c.desc)}</p>
+      ${c.tags ? `<div style="margin-top:8px">${c.tags.map(t => `<span class="chip">${T(t)}</span>`).join("")}</div>` : ""}
+      ${c.labs ? `<div class="labs">${c.labs.map(l => `<div class="lab ${l.score.split("/")[0] === l.score.split("/")[1] ? "full" : ""}"><b>${l.n}</b><small>${l.lvl} · ${l.score}</small></div>`).join("")}</div>` : ""}
+      ${c.cred ? `<p class="mono muted" style="margin-top:10px;font-size:.78rem">${c.cred}</p>` : ""}</div></div>`).join("")}</div></section>`;
+
+  /* INTERESTS */
+  const interests = `<section id="interests">${head("interests", D.interestsSub)}<div class="interests">${D.interests.map(x => `<article class="card interest rv"><i aria-hidden="true">${x.ic}</i><h3>${T(x.t)}</h3><p>${T(x.d)}</p></article>`).join("")}</div></section>`;
+
+  /* CERTS */
+  const certCard = (c, prep) => `<div class="card cert tilt ${prep ? "prep" : ""} ${c.img ? "has-img" : ""}">${c.img ? `<button type="button" class="cthumb" data-img="${c.img}" aria-label="${T(c.t)}"><img loading="lazy" src="${c.img}" alt="${T(c.t)}"></button>` : ""}<div class="cmeta"><div class="ic">${c.ic}</div><div><h4>${T(c.t)}</h4><small>${T(c.by)}${c.d ? " · " + T(c.d) : ""}</small>${c.url ? `<a class="v" href="${c.url}" target="_blank" rel="noopener">${u.verify} ↗</a>` : ""}</div></div></div>`;
+  const certs = `<section id="certs">${head("certs", D.certSub)}
+    ${D.certGroups.map(g => `<div class="cg rv"><h3>${T(g.name)}</h3><div class="grid g3">${g.items.map(c => certCard(c)).join("")}</div></div>`).join("")}
+    ${D.certPrep ? `<div class="cg rv"><h3>${T(D.certPrep.name)}</h3><div class="grid g3">${D.certPrep.items.map(c => certCard(c, true)).join("")}</div></div>` : ""}</section>`;
+
+  /* GITHUB */
+  const gh = `<section id="github">${head("github", D.ghSub)}<div class="gh">
+    <div class="card rv tilt"><div class="ghp"><div class="av" id="ghav">${D.initials}</div><div><h3>${D.name}</h3><div class="muted mono">@${D.handle}</div></div></div>
+      <p class="muted">${T(D.ghBio)}</p>
+      <div class="ghs"><div><b id="ghr">—</b><small class="muted">${u.repos}</small></div><div><b id="ghf">—</b><small class="muted">${u.followers}</small></div><div><b id="ghst">—</b><small class="muted">${u.stars}</small></div></div>
+      <a class="btn primary" href="${D.github}" target="_blank" rel="noopener">${u.seeGh} ↗</a></div>
+    <div class="rv"><h3 style="margin-bottom:12px;font-family:ui-monospace,Menlo,monospace">${u.topRepos}</h3><div id="repos"><p class="muted">…</p></div></div></div></section>`;
+
+  /* CONTACT */
+  const contact = `<section id="contact">${head("contact", D.contactSub)}<div class="contact">
+    <div class="card rv tilt"><h3 style="margin-bottom:8px">${u.working}</h3><p class="muted">${T(D.contactLead)}</p>
+      <div class="crow"><span>${D.email}</span><button data-copy="${D.email}">${u.copy}</button></div>
+      <div class="crow"><span>${D.phone}</span><button data-copy="${D.phone}">${u.copy}</button></div>
+      <div class="crow"><span>${T(D.location)}</span></div>
+      <div class="cta"><a class="btn portfolio-download" href="/hajar-boudhih-portfolio.pdf" download>${u.portfolioPdf}</a>${D.cv ? `<a class="btn primary" href="${D.cv}" download>${u.dl}</a>` : ""}</div></div>
+    <form class="card rv" id="form"><label>${u.fName}</label><input id="fn" required><label>${u.fEmail}</label><input id="fe" type="email" required>
+      <label>${u.fSubj}</label><select id="fs">${u.subjects.map(s => `<option>${s}</option>`).join("")}</select>
+      <label>${u.fMsg}</label><textarea id="fm" required></textarea><div class="cta"><button class="btn primary" type="submit">${u.send}</button></div><p class="note">${u.fNote}</p></form></div>
+    <div class="big rv">Get in <span>touch</span> ✦</div></section>`;
+
+  $("#app").innerHTML = home + about + exp + renderEdu(u) + skills + proj + ctf + community + interests + certs + gh + contact;
+  $("#tools").innerHTML = toolTiles();
+  document.querySelectorAll("#tools img[data-fb]").forEach(i => i.addEventListener("error", () => { const s = document.createElement("span"); s.className = "bdg"; s.style.color = FB[i.dataset.slug] || "var(--accent)"; s.textContent = i.dataset.fb; i.replaceWith(s); }));
+  $("#footer").innerHTML = `© ${new Date().getFullYear()} ${D.name} — ${u.foot} ${T(D.location).split(",")[0]}`;
+  bindUI(); startTyping(); loadGithub();
+}
+
+/* typing */
+let typeTimer;
+function startTyping() {
+  clearTimeout(typeTimer);
+  const el = $("#typed"), words = D.roles[lang]; let w = 0, c = 0, del = false;
+  (function tick() {
+    const word = words[w]; el.textContent = word.slice(0, c);
+    if (!del && c === word.length) { del = true; typeTimer = setTimeout(tick, 1400); return; }
+    if (del && c === 0) { del = false; w = (w + 1) % words.length; }
+    c += del ? -1 : 1; typeTimer = setTimeout(tick, del ? 35 : 70);
+  })();
+}
+
+/* GitHub live data */
+async function loadGithub() {
+  try {
+    const [u, r] = await Promise.all([
+      fetch(`https://api.github.com/users/${D.handle}`).then(x => x.ok ? x.json() : Promise.reject()),
+      fetch(`https://api.github.com/users/${D.handle}/repos?per_page=100&sort=updated`).then(x => x.ok ? x.json() : Promise.reject())
+    ]);
+    $("#ghr").textContent = u.public_repos; $("#ghf").textContent = u.followers;
+    $("#ghst").textContent = r.reduce((a, x) => a + x.stargazers_count, 0);
+    $("#ghav").innerHTML = `<img src="${u.avatar_url}&s=200" alt="">`;
+    const top = r.filter(x => !x.fork).sort((a, b) => b.stargazers_count - a.stargazers_count || new Date(b.pushed_at) - new Date(a.pushed_at)).slice(0, 6);
+    $("#repos").innerHTML = top.map(x => `<a class="repo" href="${x.html_url}" target="_blank" rel="noopener"><b>${x.name}</b><p>${x.description || ""}</p><small>${x.language || ""} ${x.stargazers_count ? "· ★ " + x.stargazers_count : ""}</small></a>`).join("") || "";
+  } catch (e) { $("#repos").innerHTML = `<p class="muted">GitHub API unavailable (check the "handle" in the config).</p>`; }
+}
+
+/* UI behaviours */
+let io;
+function bindUI() {
+  if (io) io.disconnect();
+  io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add("in");
+    e.target.querySelectorAll("[data-w]").forEach(b => b.style.width = b.dataset.w + "%");
+    e.target.querySelectorAll("[data-count]").forEach(n => {
+      const to = +n.dataset.count, pre = n.dataset.prefix || ""; let v = 0;
+      (function step() { v += Math.max(1, to / 40); if (v >= to) n.textContent = pre + to; else { n.textContent = pre + Math.floor(v); requestAnimationFrame(step); } })();
+    });
+    io.unobserve(e.target);
+  }), { threshold: .12 });
+  document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+  document.querySelectorAll(".tilt").forEach(c => {
+    c.addEventListener("mousemove", e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `perspective(700px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-3px)`; });
+    c.addEventListener("mouseleave", () => c.style.transform = "");
+  });
+  document.querySelectorAll(".links a").forEach(a => a.addEventListener("click", () => $("#links").classList.remove("open")));
+
+  document.querySelectorAll(".tabs").forEach(t => t.addEventListener("click", e => {
+    const b = e.target.closest(".tab"); if (!b) return;
+    t.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+    const box = t.dataset.group === "tools" ? $("#tools") : $("#others");
+    box.querySelectorAll("[data-cat]").forEach(el => el.classList.toggle("hide", b.dataset.f !== "all" && el.dataset.cat !== b.dataset.f));
+  }));
+
+  document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", () => {
+    navigator.clipboard && navigator.clipboard.writeText(b.dataset.copy).catch(() => {});
+    const o = b.textContent; b.textContent = UI[lang].copied; setTimeout(() => b.textContent = o, 1500);
+  }));
+  document.querySelectorAll("[data-img]").forEach(s => s.addEventListener("click", () => { $("#lightbox img").src = s.dataset.img; $("#lightbox").classList.add("on"); }));
+
+  $("#form").addEventListener("submit", e => {
+    e.preventDefault();
+    const body = `${$("#fm").value}\n\n— ${$("#fn").value} (${$("#fe").value})`;
+    location.href = `mailto:${D.email}?subject=${encodeURIComponent($("#fs").value)}&body=${encodeURIComponent(body)}`;
+  });
+}
+$("#lightbox").onclick = () => $("#lightbox").classList.remove("on");
+
+window.addEventListener("scroll", () => {
+  const h = document.documentElement;
+  $("#progress").style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + "%";
+  let cur = ""; document.querySelectorAll("section").forEach(s => { if (s.getBoundingClientRect().top < 160) cur = s.id; });
+  document.querySelectorAll(".links a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + cur));
+}, { passive: true });
+
+/* theme + lang */
+function setTheme(t) { document.documentElement.dataset.theme = t; $("#theme").textContent = t === "dark" ? "☀️" : "🌙"; try { localStorage.setItem("theme", t); } catch (e) {} }
+let saved = null; try { saved = localStorage.getItem("theme"); } catch (e) {}
+setTheme(saved || "dark");
+$("#theme").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+$("#lang").onclick = () => { lang = lang === "fr" ? "en" : "fr"; try { localStorage.setItem("lang", lang); } catch (e) {} render(); };
+$("#burger").onclick = () => $("#links").classList.toggle("open");
+
+/* particle background */
+(function () {
+  return; /* old particle network disabled: replaced by the galaxy sky below */
+  const cv = $("#bg"), ctx = cv.getContext("2d"); let W, H, P = [], m = { x: -999, y: -999 };
+  function size() { W = cv.width = innerWidth; H = cv.height = innerHeight; P = Array.from({ length: Math.min(90, Math.floor(W * H / 20000)) }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .4, vy: (Math.random() - .5) * .4 })); }
+  addEventListener("resize", size); addEventListener("mousemove", e => { m.x = e.clientX; m.y = e.clientY; }); size();
+  (function loop() {
+    ctx.clearRect(0, 0, W, H);
+    const col = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim(); ctx.fillStyle = col; ctx.strokeStyle = col;
+    P.forEach((p, i) => {
+      p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1;
+      ctx.globalAlpha = .5; ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 7); ctx.fill();
+      for (let j = i + 1; j < P.length; j++) { const q = P[j], d = Math.hypot(p.x - q.x, p.y - q.y); if (d < 130) { ctx.globalAlpha = (1 - d / 130) * .22; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); } }
+      const d2 = Math.hypot(p.x - m.x, p.y - m.y); if (d2 < 160) { ctx.globalAlpha = (1 - d2 / 160) * .5; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(m.x, m.y); ctx.stroke(); }
+    });
+    requestAnimationFrame(loop);
+  })();
+})();
+
+/* Quiet galaxy field: a faint Milky Way band, distant stars, and occasional meteors. */
+(function () {
+  const cv = document.getElementById("sky"), ctx = cv.getContext("2d"); let W = 0, H = 0, S = [], SH = [], mx = 0, my = 0, next = 720, dpr = 1;
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight; cv.width = Math.floor(W * dpr); cv.height = Math.floor(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    S = Array.from({ length: Math.min(300, Math.floor(W * H / 4400)) }, () => {
+      const x = Math.random() * W, band = Math.random() < .56;
+      return { x, y: band ? H * (.91 - .67 * x / Math.max(W, 1)) + (Math.random() - .5) * H * .24 : Math.random() * H,
+        r: Math.random() * .85 + .25, z: Math.random() * .8 + .2, p: Math.random() * 6.28, s: Math.random() * .012 + .003, warm: Math.random() < .13 };
+    });
+  }
+  addEventListener("resize", size); addEventListener("mousemove", e => { mx = e.clientX / Math.max(W, 1) - .5; my = e.clientY / Math.max(H, 1) - .5; }, { passive: true }); size();
+  function frame(t = 0) {
+    const dark = document.documentElement.dataset.theme !== "light";
+    const accent = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
+    const accent2 = getComputedStyle(document.documentElement).getPropertyValue("--accent2").trim();
+    const fg = getComputedStyle(document.documentElement).getPropertyValue("--fg").trim();
+    ctx.clearRect(0, 0, W, H);
+    ctx.save(); ctx.translate(W * .52 + mx * 8, H * .53 + my * 6); ctx.rotate(-.43);
+    const band = ctx.createLinearGradient(0, -H * .42, 0, H * .42);
+    band.addColorStop(0, "transparent"); band.addColorStop(.3, accent2); band.addColorStop(.4, accent);
+    band.addColorStop(.5, fg); band.addColorStop(.6, accent); band.addColorStop(.7, accent2); band.addColorStop(1, "transparent");
+    ctx.globalAlpha = dark ? .12 : .07; ctx.fillStyle = band; ctx.fillRect(-W, -H, W * 2, H * 2);
+    ctx.globalAlpha = 1; ctx.restore();
+    S.forEach(s => {
+      const a = calm ? .4 * s.z : (.22 + .48 * Math.abs(Math.sin(t * s.s + s.p))) * s.z;
+      ctx.globalAlpha = a; ctx.fillStyle = s.warm ? (s.z > .6 ? accent : accent2) : fg; ctx.beginPath(); ctx.arc(s.x + mx * 12 * s.z, s.y + my * 12 * s.z, s.r, 0, Math.PI * 2); ctx.fill();
+    });
+    ctx.globalAlpha = 1;
+    if (!calm && --next < 0) { next = 840 + Math.random() * 900; SH.push({ x: W * (.62 + Math.random() * .34), y: H * Math.random() * .28, vx: -3 - Math.random() * 2, vy: 1.5 + Math.random(), life: 0 }); }
+    SH = SH.filter(s => s.life < 55);
+    SH.forEach(s => { s.x += s.vx; s.y += s.vy; s.life++; ctx.globalAlpha = 1 - s.life / 55; ctx.strokeStyle = fg; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(s.x, s.y); ctx.lineTo(s.x - s.vx * 8, s.y - s.vy * 8); ctx.stroke(); });
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+
+(function(){ if (matchMedia("(hover:none)").matches) return;
+  const r = document.createElement("div"), d = document.createElement("div"); r.className = "cur"; d.className = "cur-dot"; document.body.append(r, d);
+  let x = 0, y = 0, rx = 0, ry = 0;
+  addEventListener("mousemove", e => { x = e.clientX; y = e.clientY; d.style.opacity = r.style.opacity = 1; d.style.left = x + "px"; d.style.top = y + "px"; });
+  addEventListener("mouseover", e => r.classList.toggle("big", !!e.target.closest("a,button,.tile,.card,.tab,.chip")));
+  (function loop(){ rx += (x - rx) * .18; ry += (y - ry) * .18; r.style.left = rx + "px"; r.style.top = ry + "px"; requestAnimationFrame(loop); })();
+})();
+render();
+</script>
+</body>
+</html>
